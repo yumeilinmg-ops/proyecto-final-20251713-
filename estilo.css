@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;}
+  
+
+header {font-style: italic;text-align: center;color: #FEEC41; padding: 10px;border-bottom: #FEEC41;font-size: large;letter-spacing: 10px;padding: 10px
+    ;border-bottom: 2px solid;background-color:#760031; font-family: "Great Vibes", cursive}
+  header p {font-family: 'Courier New', Courier, monospace;} 
+    nav {display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px
+
+    ;justify-content: space-around;color: #FEEC41;background-color: #760031;}
+    nav a { color: #FEEC41;text-decoration: none;;border-color: #FEEC41;padding: 8px 16px;border-radius: 30px ;border: 1px solid;margin: 10px;} 
+     nav a:hover {background-color: #FEEC41;color: #760031;}  
+     
+    .tarjeta img {width: 200PX;border-radius: 10PX 60PX 30px;object-fit:cover ;display:block;border: 2px solid  #760031;}
+
+    .FONDO {height: 400px ;object-fit: cover;opacity: 0.4;display: block;}
+
+    .hero {background-color: #FEEC41;background-size: cover;position: relative;display: flex;flex-direction: column;justify-content: center;align-items: center;text-align: center;padding: 60px 40 px
+     display flex;gap:20PX ;}
+.hero  h1 { font-family: "Clicker Script", cursive;
+  
+  font-style: italic;color: #c6045b;padding: 10PX ;}
+  .hero P {color: #780535;text-align: center;padding: 10px;}
+
+.Bienvenida { background-color: #fff8ffe7;color: #760031;text-align: center;padding: 50px 20px;}
+.Bienvenida h2 {font-family: "Great Vibes", cursive;font-size: 40px;font-weight: normal;margin-bottom: 15PX
+    ;}
+    .Bienvenida P { text-align: center;margin: 10PX;}
+        .boton {display: inline-block;background-color: #760031;color: #FEEC41;text-decoration:none ; padding: 12PX 24PX;border-radius: 100PX;}
+        .boton:hover {background-color: #FEEC41;color: #760031;}
+        .servicios {padding: 40PX 20 PX;color: #FEEC41;background-color: #760031;text-align: center;}
+        .servicios P {margin-bottom: 20px;}
+        .tarjetas {display: flex;flex-wrap:wrap; gap:15px    ;margin-bottom: 8px;flex: 1 1 250 px;justify-content: center;}
+        
+       div h2 { font-family: "Great Vibes";font-weight: lighter;}
+.tarjeta img { width: 300px;   display: block; margin: 0 auto;}
+
+        footer {background-color: #FEEC41;color: #760031;padding: 20px;text-align: center;}
+       .calidad {display: flex; flex-wrap: wrap; justify-content: center;gap: 20px; padding: 20px;
+}
+
+.productos { flex: 1 1 260px; max-width: 360px; background-color: #b16868; border: 2px solid #760031; border-radius: 15px; overflow: hidden; color: #760031;
+}
+
+.productos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; display: block;
+}
+
+.productos h3,.productos p { padding: 8px 15px;
+}
+.MAL { background-color: #760031;color: #FEEC41;text-align: center;padding: 50PX 20PX;}
+.MAL h2 {font-family:"Great Vibes", cursive; font-size: 40px;font-weight: normal;margin-bottom: 15px;}
+.MAL p {max-width: 700PX;margin: auto;line-height: 1.6;}
+.LOL {display: flex; flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;padding: 20px;color: #760031;}
+  .contenido {flex: 3 1 220PX;}
+  aside{flex: 1 1 200px;background-color: #760031;padding: 20px;}
+  aside h2,p {color: #ffffff;margin: 15
+    px;}
+  
+  table {border-collapse: collapse;width: 100%;margin: 20px;color: #760031;}
+  
+  th, td {border: 2PX solid #760031;padding: 8px;}
+
+  .content h2, .content H1 {font-style: italic;text-align: center;color: #760031;margin: 15 px 0.8 px;}
+   .content p {font-style: italic;text-align: justify;color: #080004 ;line-height: 1.6;margin-bottom: 10px;background-color: #fff8ffe7;}
+   .content h1 {background-color: #FEEC41;}
+   
+   li { margin: 10px;text-align: justify;}
+   strong {color: #c6045b;}
+   ul { background-color: #FEEC41;border-radius: 10px ;margin: 20px
+    ;}
+   .dos-columnas {  display: flex;  flex-wrap: wrap;  gap: 30px;  padding: 30px 20px;  color: #760031;
+}
+
+.datos,
+.ubicacion {  flex: 1 1 300px;
+}
+
+.datos {  background-color: #fdecec;  border: 2px solid #760031;  border-radius: 15px;  padding: 20px;
+}
+
+.datos h2 {  margin: 15px 0 8px;  font-family: "Great Vibes", cursive;  font-weight: normal;  font-size: 30px;
+}
+
+.datos ul { padding-left: 25px;
+}
+
+.datos li { margin-bottom: 6px;}
+
+.ubicacion h2 {
+  margin-bottom: 10px;
+  font-family: "Great Vibes", cursive;
+  font-weight: normal;
+  font-size: 30px;
+}
+.ubicacion img { width: 100%; border-radius: 15px; border: 2px solid #5b0025; display: block;}
+
+a {  text-decoration: none;  color: #760031;
+}
+
+a:hover {  text-decoration: underline;
+}
